@@ -1,5 +1,5 @@
 # 💫 About Me:
-Currently working as a Data Analyst and Business Analyst, with a strong focus on building self-designed, end-to-end projects that combine real-time analytics and AI-driven insights to solve practical business problems.<br>
+Currently working as a Ai Business Analyst/ PM , with a strong focus on building self-designed, end-to-end projects that combine real-time analytics and AI-driven insights to solve practical business problems.<br>
 
 
 ## 🌐 Socials:
